@@ -1,0 +1,72 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="nck.Master.cs" Inherits="WebApplication1.nck" %>
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>The New College Kolhapur</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="css/style.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header>
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="Home.aspx"><span>NC</span>k Kolhapur</a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="Home.aspx">Home</a></li>
+                    <li><a href="About.aspx">About</a></li>
+                    <li><a href="Courses.aspx">Courses</a></li>
+                    <li><a href="Scholarships.aspx">Scholarships</a></li>
+                    <li><a href="Contact.aspx">Contact Us</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="container">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About NCk</h3>
+                    <p>The New College, Kolhapur is premier educational institution dedicated to academic excellence and holistic development since 1971.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="About.aspx">About Us</a></li>
+                        <li><a href="Courses.aspx">Academic Courses</a></li>
+                        <li><a href="Scholarships.aspx">Scholarships</a></li>
+                        <li><a href="Contact.aspx">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 1062, A Ward, Shivaji Peth, Kolhapur</li>
+                        <li><i class="fas fa-phone"></i> +91 0231 2621187</li>
+                        <li><i class="fas fa-envelope"></i> info@nckolhapur.edu.in</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <%= DateTime.Now.Year %> The New College Kolhapur. All Rights Reserved. | Managed by Harshad Teli</p>
+            </div>
+        </footer>
+    </form>
+</body>
+</html>
